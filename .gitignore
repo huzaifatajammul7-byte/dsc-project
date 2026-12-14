@@ -1,0 +1,17 @@
+# Foundry build output
+out/
+cache/
+broadcast/
+
+# Dependencies are committed as git submodules (see .gitmodules)
+
+# Secrets
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Freebuff local state
+.freebuff/
